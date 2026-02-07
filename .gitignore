@@ -1,0 +1,16 @@
+# Compiled
+*.o
+*.out
+pacman
+
+# Debug
+*.dSYM/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
